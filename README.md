@@ -1,7 +1,7 @@
 # gnos
 
 Watches Steam prices and tells Discord when they change.
-https://gnos.teityura.com
+https://old.gnos.teityura.com
 
 ## How it works
 
